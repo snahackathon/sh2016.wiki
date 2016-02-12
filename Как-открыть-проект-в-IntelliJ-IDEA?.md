@@ -1,0 +1,5 @@
+![](https://github.com/pritykovskaya/pics/blob/master/initial.png)
+![](https://github.com/pritykovskaya/pics/blob/master/select_project.png)
+![](https://github.com/pritykovskaya/pics/blob/master/prefer_sbt.png)
+![](https://github.com/pritykovskaya/pics/blob/master/settings.png)
+![](https://github.com/pritykovskaya/pics/blob/master/last.png)
